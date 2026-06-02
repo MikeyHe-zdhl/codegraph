@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.pycache_compile/
+.DS_Store
+outputs/*.html
+outputs/*.json
+*.pyc
+lib/
